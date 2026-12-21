@@ -1,1 +1,7 @@
 # YouvaIntern-Task2
+
+This report presents my advanced submission for Task 2: Hands-On Data Lab Implementation as part of the Data Analyst Internship. Moving beyond introductory library verification, this lab delivers an end-to-end Python data analysis pipeline built with NumPy, Pandas, Matplotlib, and Seaborn.
+
+The workflow processes a realistic retail dataset of 240 unique orders across 12 months (January to December 2026), four geographical regions (South, West, North, and East), four product categories, and three customer segments. A structured data cleaning pipeline detects and removes exact duplicate rows, applies category-specific median imputation for missing unit quantities, fills missing discount entries, and flags high-value order outliers using the Interquartile Range (IQR) method. Next, six analytical features—Gross Sales, Discount Amount, Net Sales, Total Cost, Profit, and Profit Margin Percentage—are engineered to enable multi-dimensional evaluation through regional summary tables and a Region × Category pivot table.
+
+Four visualizations are generated and embedded in the report: a grouped bar chart comparing regional net sales against profit, a monthly revenue trend line paired with a 3-month moving average, a feature correlation heatmap, and a category profit boxplot highlighting distribution spread and outliers. Key findings reveal the trade-off between aggressive discounting and profit margins, regional revenue leaders, and category-level profitability differences.
